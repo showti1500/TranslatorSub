@@ -1,0 +1,17 @@
+flask==2.3.3
+flask-cors==4.0.0
+yt-dlp==2023.9.24
+openai-whisper==20231117
+torch
+torchvision
+torchaudio
+googletrans==4.0.0rc1
+ffmpeg-python==0.2.0
+requests==2.31.0
+werkzeug==2.3.7
+python-dotenv==1.0.0
+srt==3.5.3
+langdetect==1.0.9
+numpy
+scipy
+more-itertools
